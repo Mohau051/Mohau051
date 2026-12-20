@@ -1,140 +1,48 @@
-<div align="center">
+[![Mohau Letooane — Software developer building web apps, mobile apps and 2D games](assets/profile.jpg)](https://admirable-faloodeh-109877.netlify.app/)
 
-# 🚀 Mohau Letooane  
-### Software Developer | Cosmic Builder | Problem Solver  
+<p align="center">
+  <a href="https://admirable-faloodeh-109877.netlify.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://admirable-faloodeh-109877.netlify.app/Mohau_Letooane_CV.pdf"><strong>View my CV</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/mohau-letooane-4b30b22a7/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:letooanemohau66@gmail.com"><strong>Email me</strong></a>
+</p>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" />
+I'm Mohau, a software developer based in **Bloemfontein, South Africa**. I build web applications with C# and ASP.NET Core, mobile apps with Flutter, and games with Unity. **I'm open to software development opportunities**, particularly in .NET and Flutter.
 
-> *“Each of you should use whatever gift you have received to serve others,  
-> as faithful stewards of God’s grace in its various forms.”*  
-> **— 1 Peter 4:10**
+## JobTrack
 
----
+During my job search, I kept asking myself two questions. Had I already applied for this role? How much time had I spent on the application?
 
-🌍 **Bloemfontein, Free State**  
-📧 **letooanemohau66@gmail.com**
+I built [JobTrack](https://github.com/Mohau051/jobtrack) to answer both. I can save a vacancy, schedule a reminder and start a focus timer while I tailor my CV. When I mark the job as applied, it counts towards my daily and monthly goals and keeps its time history.
 
-</div>
+**[Try JobTrack](https://jobtrack-mohau051.netlify.app/)** · **[Explore the C# source](https://github.com/Mohau051/jobtrack)**
 
----
+The live version saves your data in your browser. The C# project uses ASP.NET Core MVC, Entity Framework Core, SQL Server and Bootstrap.
 
-## 🌌 About Me  
+## More projects
 
-I’m a **Software Developer** passionate about crafting **clean, efficient, and maintainable code**.  
-I enjoy turning **complex problems into elegant solutions** through thoughtful design and purposeful development.
+| Project | What I built | Tools |
+| --- | --- | --- |
+| [Fixem](https://github.com/Mohau051/fixem) | A place for young South Africans to find work, take short courses and earn digital badges. | Flutter, Dart, Firebase |
+| [FlowFinance](https://github.com/Mohau051/FlowFinance-Mobile-Application-) | An expense tracker that syncs transactions between web and mobile. | ASP.NET MVC, Flutter, Firebase |
+| [Hospital Management](https://github.com/Mohau051/HospitalManagement) | A mobile app for patients to book appointments and hospital staff to manage them. | Flutter, Firebase |
+| [HealthTech Booking System](https://github.com/Mohau051/HealthTechBookingSystem) | Patient registration, sign-in and profile management for a healthcare web app. | ASP.NET Core MVC, Firebase |
+| [Interactive portfolio](https://github.com/Mohau051/Portfolio_Mohau) | A starfield that reacts to your pointer and a ringed planet you can rotate. | JavaScript, Canvas, WebGL |
 
-Whether it’s **mobile apps**, **web systems**, or **games**, I build with intention —  
-*code that works, scales, and serves people.*
+I also built **Mosa Salon**, a private appointment booking app in Flutter, and a [to-do list](https://github.com/Mohau051/To-Do-List) in vanilla JavaScript.
 
----
+### Games in Unity and C#
 
-## ⚙️ Tech Stack  
+In [KnightMaze](https://github.com/Mohau051/KnightMaze), you slip past patrolling monsters to find a key. In [RobotDrop](https://github.com/Mohau051/RobotDrop), you dodge spikes as you descend. In [MemoDash](https://github.com/Mohau051/MemoDash-), you steer a fish through currents and past predators.
 
-<div align="center">
+## Education
 
-<img src="https://skillicons.dev/icons?i=html,css,js,dart,flutter,cs,dotnet,firebase,unity,sql" />
+I studied Information Technology at the **Central University of Technology, Free State**.
 
-</div>
+- Postgraduate Diploma in Information Technology — **with distinction**
+- Advanced Diploma in Information Technology — **cum laude**
+- Diploma in Information Technology — **cum laude**
 
-**Languages & Tools I Use:**
-- **Frontend:** HTML, CSS, JavaScript  
-- **Mobile:** Flutter, Dart  
-- **Backend:** ASP.NET MVC, Firebase  
-- **Databases:** SQL, Firebase  
-- **Game Dev:** Unity, C#  
+Away from the keyboard, I enjoy playing sports. My faith shapes how I think about the work I do.
 
----
-
-## 🛠️ Featured Projects  
-
-### ✅ To-Do List  
-**Tech:** HTML, CSS, JavaScript  
-📌 A simple and clean To-Do List application focused on DOM manipulation and user interaction.  
-🔗 *Public Repository*
-
----
-
-### 💇‍♀️ Mosa Salon Application *(Private)*  
-**Tech:** Flutter, Dart  
-📌 A hair salon appointment booking application designed to streamline customer scheduling.
-
----
-
-### 💰 FlowFinance – Mobile & Web  
-**Tech:** Flutter, ASP.NET MVC, Firebase  
-📌 A cross-platform finance management system where users manage profiles, expenses, and financial data securely.  
-🔗 *Public Repository*
-
----
-
-### 🏥 Hospital Management App  
-**Tech:** Flutter, Firebase  
-📌 A mobile application designed to improve interactions between patients and hospital systems.  
-🔗 *Public Repository*
-
----
-
-### 🐟 MemoDash  
-**Tech:** Unity, C#  
-📌 A vibrant 2D endless runner set underwater. Dodge predators, collect boosts, and survive the ocean depths.  
-🔗 *Public Repository*
-
----
-
-### 🤖 RobotDrop  
-**Tech:** Unity, C#  
-📌 A 2D endless runner where a robot descends through dangerous floors while avoiding spikes and enemies.  
-🔗 *Public Repository*
-
----
-
-### 🗝️ KnightMaze  
-**Tech:** Unity, C#  
-📌 A dungeon-style 2D maze game featuring AI enemies, keys, and escape mechanics.  
-🔗 *Public Repository*
-
----
-
-### 🌍 Fixem  
-**Tech:** Flutter, Firebase  
-📌 An **Integrated Employment Platform for Unskilled Youth**, addressing South Africa’s youth unemployment by connecting users with job opportunities and skills development.  
-🔗 *Public Repository*
-
----
-
-## 🎯 Fun Facts  
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="250" />
-
-</div>
-
-- 🚀 I love building projects that **solve real-world problems**
-- 🎮 Game development sharpened my **logic and creativity**
-- 🌱 I believe **technology should serve people**, not just impress them
-- 📖 Faith and purpose guide my development journey
-
----
-
-## 🤝 Let’s Connect  
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/mohau-letooane-4b30b22a7">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:letooanemohau66@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-✨ *Building software with purpose, passion, and clean code* ✨  
-
-</div>
+> “Each of you should use whatever gift you have received to serve others, as faithful stewards of God’s grace in its various forms.” — **1 Peter 4:10**
